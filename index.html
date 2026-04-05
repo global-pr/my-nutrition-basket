@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="My Nutrition Basket — Healthy millet-based foods. Simple, responsive website starter." />
+  <title>My Nutrition Basket — Home</title>
+  <link rel="icon" href="./assets/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+<div class="page-bg">
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="icon-row">
+        <button class="icon-btn" type="button" aria-label="Open menu" aria-expanded="false" data-open-drawer>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <a class="brand" href="./index.html" aria-label="Go to Home">
+          <img src="./assets/logo.svg" alt="My Nutrition Basket" />
+          <div class="name">
+            <strong>MY NUTRITION BASKET</strong>
+            <span>Healthy & ethically sourced</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="icon-row" aria-label="Quick actions">
+        <button class="icon-btn" type="button" aria-label="Search (coming soon)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <div style="position:relative">
+          <button class="icon-btn" type="button" aria-label="Cart (coming soon)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6h15l-1.5 8.5H7.2L6 6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M6 6 5 3H2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8 21a1.25 1.25 0 1 0 0-2.5A1.25 1.25 0 0 0 8 21ZM18 21a1.25 1.25 0 1 0 0-2.5A1.25 1.25 0 0 0 18 21Z" fill="currentColor"/></svg>
+          </button>
+          <span class="badge" aria-label="Cart count">0</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Drawer menu -->
+  <div class="drawer-overlay" data-overlay></div>
+  <aside class="drawer" data-drawer aria-label="Site menu">
+    <div class="drawer-top">
+      <div class="brand">
+        <img src="./assets/logo.svg" alt="" />
+        <div class="name">
+          <strong>Menu</strong>
+          <span>Quick links</span>
+        </div>
+      </div>
+      <button class="icon-btn" type="button" aria-label="Close menu" data-close-drawer>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <nav>
+      <a href="./index.html" aria-current='page'>Home</a>
+      <a href="./about.html" >About Us</a>
+      <a href="./contact.html" >Contact Us</a>
+    </nav>
+
+    <div class="hint">
+      More menu items can be added later (Products, Shipping, FAQs, etc.).
+    </div>
+  </aside>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-inner">
+          <div>
+            <h1>Healthy millet foods, made with care.</h1>
+            <p>
+              A clean, responsive starter website similar to the feel of milletamma.com.
+              You can add real products, pricing, ordering and payment later.
+            </p>
+
+            <div class="cta-row">
+              <a class="btn primary" href="./contact.html">Order via WhatsApp / Call</a>
+              <a class="btn" href="./about.html">Know our story</a>
+            </div>
+
+            <p class="small" style="margin-top:0.9rem;">
+              Tip: replace placeholder product images in <code>assets/</code> with your real photos.
+            </p>
+          </div>
+
+          <div class="product-img"><img src="./assets/product-placeholder.svg" alt="Nutty Millet Cookies" /></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Featured products (sample)</h2>
+      <div class="grid">
+
+        <article class="card">
+          <div class="product-img"><img src="./assets/products/ragi-namakpara.jpg" alt="Ragi Namakpara" /></div>
+          <div class="pad">
+            <h3>Ragi Namakpara</h3>
+            <p>Crispy snack • Weight: 450 gms</p>
+            <div class="price-row">
+              <span class="price">₹ 190</span>
+              <button class="btn" type="button" aria-label="Enquire (coming soon)">Enquire</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="product-img"><img src="./assets/products/organic-jav-daliya.jpg" alt="Organic Barley(Jav) Daliya" /></div>
+          <div class="pad">
+            <h3>Ragi Namakpara</h3>
+            <p>Crispy snack • Weight: 450 gms</p>
+            <div class="price-row">
+              <span class="price">₹ 190</span>
+              <button class="btn" type="button" aria-label="Enquire (coming soon)">Enquire</button>
+            </div>
+          </div>
+        </article>
+        
+        <article class="card">
+          <div class="product-img"><img src="./assets/products/organic-multigrain-daliya.jpg" alt="Organic Multi Grain Daliya" /></div>
+          <div class="pad">
+            <h3>Ragi Namakpara</h3>
+            <p>Crispy snack • Weight: 450 gms</p>
+            <div class="price-row">
+              <span class="price">₹ 190</span>
+              <button class="btn" type="button" aria-label="Enquire (coming soon)">Enquire</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="product-img"><img src="./assets/products/combo-pack.jpg" alt="Murukku–Namakpara Combo Pack" /></div>
+          <div class="pad">
+            <h3>Murukku–Namakpara Combo Pack</h3>
+            <p>Combo pack for gifting/snacking</p>
+            <div class="price-row">
+              <span class="price">₹ 310</span>
+              <button class="btn" type="button" aria-label="Enquire (coming soon)">Enquire</button>
+            </div>
+          </div>
+        </article>
+    
+
+        <article class="card">
+          <div class="product-img"><img src="./assets/product-placeholder.svg" alt="Ragi Ladoo" /></div>
+          <div class="pad">
+            <h3>Ragi Ladoo</h3>
+            <p>Traditional sweet, millet-powered.</p>
+            <div class="price-row">
+              <span class="price">₹ 199</span>
+              <button class="btn" type="button" aria-label="Add (coming soon)">Add</button>
+            </div>
+          </div>
+        </article>
+    
+
+        <article class="card">
+          <div class="product-img"><img src="./assets/product-placeholder.svg" alt="Bajra Methi Khakhra" /></div>
+          <div class="pad">
+            <h3>Bajra Methi Khakhra</h3>
+            <p>Crunchy, travel-friendly snack.</p>
+            <div class="price-row">
+              <span class="price">₹ 149</span>
+              <button class="btn" type="button" aria-label="Add (coming soon)">Add</button>
+            </div>
+          </div>
+        </article>
+    
+
+        <article class="card">
+          <div class="product-img"><img src="./assets/product-placeholder.svg" alt="Millet Muesli" /></div>
+          <div class="pad">
+            <h3>Millet Muesli</h3>
+            <p>Breakfast mix with natural energy.</p>
+            <div class="price-row">
+              <span class="price">₹ 249</span>
+              <button class="btn" type="button" aria-label="Add (coming soon)">Add</button>
+            </div>
+          </div>
+        </article>
+    
+
+        <article class="card">
+          <div class="product-img"><img src="./assets/product-placeholder.svg" alt="Nutty Millet Cookies" /></div>
+          <div class="pad">
+            <h3>Nutty Millet Cookies</h3>
+            <p>Tea-time favourite, guilt-free.</p>
+            <div class="price-row">
+              <span class="price">₹ 199</span>
+              <button class="btn" type="button" aria-label="Add (coming soon)">Add</button>
+            </div>
+          </div>
+        </article>
+    
+
+        <article class="card">
+          <div class="product-img"><img src="./assets/product-placeholder.svg" alt="Organic Jowar Chivda" /></div>
+          <div class="pad">
+            <h3>Organic Jowar Chivda</h3>
+            <p>Light, crispy and tasty.</p>
+            <div class="price-row">
+              <span class="price">₹ 169</span>
+              <button class="btn" type="button" aria-label="Add (coming soon)">Add</button>
+            </div>
+          </div>
+        </article>
+    
+
+        <article class="card">
+          <div class="product-img"><img src="./assets/product-placeholder.svg" alt="Millet Gift Hamper" /></div>
+          <div class="pad">
+            <h3>Millet Gift Hamper</h3>
+            <p>Perfect for family & friends.</p>
+            <div class="price-row">
+              <span class="price">₹ 499</span>
+              <button class="btn" type="button" aria-label="Add (coming soon)">Add</button>
+            </div>
+          </div>
+        </article>
+    
+</div>
+    </section>
+
+    <section class="section">
+      <h2>Why millets?</h2>
+      <div class="grid">
+        <div class="card"><div class="pad">
+          <h3>Nutrient dense</h3>
+          <p>Millets are rich in fibre and packed with essential nutrients.</p>
+        </div></div>
+        <div class="card"><div class="pad">
+          <h3>Everyday friendly</h3>
+          <p>Easy to include in breakfast, snacks and healthy gifting.</p>
+        </div></div>
+        <div class="card"><div class="pad">
+          <h3>Made with care</h3>
+          <p>Simple ingredients and a focus on nourishing taste.</p>
+        </div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand" style="gap:0.7rem">
+          <img src="./assets/logo.svg" alt="" />
+          <div class="name">
+            <strong>MY NUTRITION BASKET</strong>
+            <span class="small">Millet & nutrition focused foods</span>
+          </div>
+        </div>
+        <p class="small" style="margin:0.75rem 0 0">
+          This is a starter responsive website. Online ordering, payments and admin panel can be integrated later.
+        </p>
+      </div>
+
+      <div>
+        <h3 style="margin:0 0 0.4rem; font-size:1.05rem;">Quick Links</h3>
+        <div class="small" style="display:flex; flex-direction:column; gap:0.35rem;">
+          <a href="./about.html">About Us</a>
+          <a href="./contact.html">Contact Us</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="margin:0 0 0.4rem; font-size:1.05rem;">Reach Us</h3>
+        <div class="small" style="display:flex; flex-direction:column; gap:0.35rem;">
+          <a href="tel:+9257574646">92  5757 4646</a>
+          <a href="mailto:mynutritionbasket@gmail.com">mynutritionbasket@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+<script src="./assets/script.js"></script>
+</body>
+</html>

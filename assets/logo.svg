@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="My Nutrition Basket logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f5c3f"/>
+      <stop offset="100%" stop-color="#2f7a55"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="32" cy="32" r="30" fill="url(#g)"/>
+  <circle cx="32" cy="32" r="24" fill="none" stroke="#f2c14e" stroke-width="3"/>
+
+  <!-- Basket -->
+  <g fill="none" stroke="#f4f7f3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 28 C24 20, 28 17, 32 17 C36 17, 40 20, 44 28"/>
+    <path d="M18 30 H46"/>
+    <path d="M21 30 L24 46 H40 L43 30"/>
+    <path d="M26 34 V44"/>
+    <path d="M32 34 V44"/>
+    <path d="M38 34 V44"/>
+  </g>
+
+  <!-- MNB -->
+  <text x="32" y="57" text-anchor="middle"
+        font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial"
+        font-size="10" font-weight="700"
+        fill="#f2c14e" letter-spacing="1">MNB</text>
+</svg>

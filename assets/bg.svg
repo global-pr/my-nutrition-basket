@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1440" height="900" viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g1" cx="30%" cy="20%" r="90%">
+      <stop offset="0%" stop-color="#f4f7f3"/>
+      <stop offset="55%" stop-color="#eef3ee"/>
+      <stop offset="100%" stop-color="#e7efe7"/>
+    </radialGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f5c3f" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#f2c14e" stop-opacity="0.10"/>
+    </linearGradient>
+    <pattern id="grain" width="80" height="80" patternUnits="userSpaceOnUse">
+      <g opacity="0.22" stroke="#1f5c3f" stroke-width="2" fill="none" stroke-linecap="round">
+        <path d="M10 60 C20 35, 35 20, 55 10" />
+        <path d="M22 68 C30 45, 45 25, 70 18" />
+        <path d="M12 20 C22 30, 35 42, 55 55" />
+      </g>
+      <g opacity="0.12" stroke="#b08b2e" stroke-width="2" fill="none" stroke-linecap="round">
+        <path d="M60 75 C55 55, 45 40, 30 25" />
+        <path d="M75 30 C55 35, 40 45, 25 60" />
+      </g>
+      <circle cx="62" cy="12" r="3" fill="#f2c14e" opacity="0.35"/>
+      <circle cx="18" cy="40" r="2.5" fill="#1f5c3f" opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#g1)"/>
+  <rect width="1440" height="900" fill="url(#grain)"/>
+  <rect width="1440" height="900" fill="url(#g2)"/>
+
+  <g opacity="0.12">
+    <path d="M-60 720 C240 520, 520 560, 820 380 C1100 220, 1240 230, 1500 120 L1500 980 L-60 980 Z" fill="#1f5c3f"/>
+    <path d="M-80 820 C220 600, 560 680, 860 500 C1120 340, 1280 360, 1540 240 L1540 980 L-80 980 Z" fill="#f2c14e"/>
+  </g>
+</svg>
